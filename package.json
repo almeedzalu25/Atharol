@@ -1,0 +1,22 @@
+{
+  "name": "atharol",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ATHAROL: PEMBEBASAN - FPS + simulasi kampanye planet (Three.js + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/run-tests.mjs",
+    "build:standalone": "vite build --mode standalone",
+    "build:all": "vite build && vite build --mode standalone"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "vite": "^6.0.0"
+  }
+}
